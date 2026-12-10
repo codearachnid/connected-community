@@ -1,0 +1,10 @@
+/* Shared by all four panels (admin, member, community, finance). */
+@import '../../../vendor/filament/filament/resources/css/theme.css';
+
+/* filament-flux-theme overlay: must come after Filament's base theme.
+   Remove this line if the package is uninstalled, or Vite will fail to resolve it. */
+@import '../../../vendor/alwayscurious/filament-flux-theme/resources/css/theme.css';
+
+@plugin '@tailwindcss/typography';
+@source '../../../app/Filament';
+@source '../../../resources/views/filament';
